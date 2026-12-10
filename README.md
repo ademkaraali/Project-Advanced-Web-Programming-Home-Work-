@@ -4,7 +4,7 @@
 
 | Student | Group | Assigned files | Part implemented |
 |---------|-------|----------------|------------------|
-| Melissa Haciani | A3 | `database.sql`, `database.php` 
+| Melissa Haciani | A3 | `database.sql`, `database.php` | Database schema setup and procedural `mysqli` connection |
 | Mekimene Sara | A4 | `login.php`, `logout.php` | Login form interface and complete session destruction |
 | Kara Ali Adem | A3 | `check_login.php` | User authentication, `password_verify()`,  `save_attendance.php`,session creation/regeneration and role-based redirection (Tutorial 4, Exercise 4) |
 | Ibrir Abderraouf | A3 | `professor_session.php`, `professor.php` , `admin.php` | Session authentication and role-based access restriction for the professor's session page (Tutorial 4, Exercise 5) |
