@@ -6,9 +6,9 @@
 |---------|-------|----------------|------------------|
 | Melissa Haciani | A3 | `database.sql`, `database.php` | Database schema setup and procedural `mysqli` connection |
 | Mekimene Sara | A4 | `login.php`, `logout.php` | Login form interface and complete session destruction |
-| Kara Ali Adem | A3 | `check_login.php` | User authentication, `password_verify()`,  `save_attendance.php`,session creation/regeneration and role-based redirection (Tutorial 4, Exercise 4) |
+| Kara Ali Adem | A3 | `check_login.php` , `save_attendance.php` | User authentication, `password_verify()`,  `save_attendance.php`,session creation/regeneration and role-based redirection (Tutorial 4, Exercise 4) |
 | Ibrir Abderraouf | A3 | `professor_session.php`, `professor.php` , `admin.php` | Session authentication and role-based access restriction for the professor's session page (Tutorial 4, Exercise 5) |
-| Kermiche Wassim Abdelghani | A3 | `attendance_ajax.js`, `save_attendance.php`, `student.php` | jQuery AJAX asynchronous attendance update and server response (Tutorial 3, Exercise 7) |
+| Kermiche Wassim Abdelghani | A3 | `attendance_ajax.js` , `student.php` | jQuery AJAX asynchronous attendance update and server response (Tutorial 3, Exercise 7) |
 
 ## Tutorial 3 - Exercise 7: Question 1
 
